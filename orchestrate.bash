@@ -1,0 +1,2 @@
+uv run ImageEmbedder/encrypt.py --in ImageEmbedder/secret.txt  --out ImageEmbedder/encrypted.bin --key mykey.key                      
+uv run ImageEmbedder/embed.py --image /Users/maryamsaad/Downloads/IMG_9350.png  --data ImageEmbedder/encrypted.bin  --out stego.png
