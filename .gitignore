@@ -1,1 +1,9 @@
 .venv
+*.png
+__pycache__
+.github
+ImageEmbedder/__pycache__
+ImageEmbedder/tests/__pycache__
+mykey.key
+*.bin
+*.txt
